@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>🎓 Student ERP</h2>
+    <ul>
+      <li class="active" onclick="navigate(this,'dashboard')">📊 Dashboard</li>
+      <li onclick="navigate(this,'marks')">📘 Marks</li>
+      <li onclick="navigate(this,'attendance')">📅 Attendance</li>
+      <li onclick="navigate(this,'timetable')">⏰ Timetable</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div>
+        <h3>Hello, <span>Arpan 👋</span></h3>
+        <p>B.Tech ECE | NIT Jamshedpur</p>
+      </div>
+      <div class="profile">
+        <div class="avatar">A</div>
+        <span>Arpan Karak</span>
+      </div>
+    </div>
+
+    <!-- Sections -->
+    <section id="dashboard" class="section active">
+      <div class="cards">
+        <div class="card">
+          <h4>CGPA</h4>
+          <p>7.56</p>
+        </div>
+        <div class="card">
+          <h4>Attendance</h4>
+          <p>85%</p>
+        </div>
+        <div class="card">
+          <h4>Subjects</h4>
+          <p>6</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="marks" class="section">
+      <h3>Semester Marks</h3>
+      <div class="list-card">
+        <p>Maths <span>80</span></p>
+        <p>ECE <span>75</span></p>
+        <p>Physics <span>78</span></p>
+      </div>
+    </section>
+
+    <section id="attendance" class="section">
+      <h3>Attendance Overview</h3>
+      <div class="progress-box">
+        <div class="progress-bar">85%</div>
+      </div>
+    </section>
+
+    <section id="timetable" class="section">
+      <h3>Weekly Timetable</h3>
+      <div class="list-card">
+        <p>Mon – ECE</p>
+        <p>Tue – Maths</p>
+        <p>Wed – Physics</p>
+        <p>Thu – Lab</p>
+        <p>Fri – Seminar</p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
